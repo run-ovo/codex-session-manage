@@ -1,0 +1,7 @@
+interface:
+  display_name: "Session"
+  short_description: "Manage Codex session files safely"
+  default_prompt: "Use $session to list Codex sessions, including archived ones."
+
+policy:
+  allow_implicit_invocation: true
